@@ -1,0 +1,1824 @@
+{
+ "settings": {
+  "brand": {
+   "name": "Dehleez",
+   "tagline": "Farmhouses, holiday homes and land beyond the city"
+  },
+  "look": {
+   "ink": "#0f2a2c",
+   "accent": "#f2b544",
+   "river": "#1e6468",
+   "logo": "",
+   "logo_light": "",
+   "favicon": ""
+  },
+  "contact": {
+   "person": "Abhay Sharma",
+   "phone": "+91 95287 30156",
+   "whatsapp": "919528730156",
+   "email": "hello@example.com",
+   "address": "Rishikesh, Uttarakhand",
+   "hours": "Every day, 9 am to 8 pm",
+   "instagram": "",
+   "facebook": "",
+   "youtube": ""
+  },
+  "home": {
+   "slides": [
+    {
+     "time": "5:50 am",
+     "line": "Mornings start with mist, not traffic.",
+     "image": "/media/hero0-2000.webp"
+    },
+    {
+     "time": "12:30 pm",
+     "line": "Lunch outside. The river does the talking.",
+     "image": "/media/hero1-2000.webp"
+    },
+    {
+     "time": "6:40 pm",
+     "line": "Far enough to hear the river.",
+     "image": "/media/hero2-2000.webp"
+    },
+    {
+     "time": "9:30 pm",
+     "line": "Turn the lamps off. The sky is already on.",
+     "image": "/media/hero3-2000.webp"
+    }
+   ],
+   "start": 2,
+   "hero_video": "",
+   "intro": "We help families from Mumbai, Pune and Bengaluru buy farmhouses, holiday homes and land in the villages, far from the city.",
+   "featured_title": "Places worth the drive",
+   "featured_text": "Farmhouses, holiday homes and open land. Every listing shows the road, the water and the state of the papers.",
+   "land_title": "An empty plot, and what it could hold",
+   "land_text": "Most people cannot picture a house on bare land. Drag the line to see two small cottages on the same riverside meadow.",
+   "land_before": "/media/land0-2000.webp",
+   "land_after": "/media/land1-2000.webp",
+   "tags_title": "What should be outside the door?",
+   "visit_title": "See it before you decide",
+   "steps": [
+    {
+     "title": "Pick a day",
+     "text": "Choose an open date on any property page."
+    },
+    {
+     "title": "We confirm",
+     "text": "You get a yes, or a better time, by email and phone."
+    },
+    {
+     "title": "Walk the land",
+     "text": "We meet you there and walk the boundary together."
+    },
+    {
+     "title": "Read the papers",
+     "text": "Take copies to your own lawyer before you pay anything."
+    }
+   ],
+   "sell_title": "Have land or a farmhouse to sell?",
+   "sell_text": "Tell us where it is and how big. We will call you back.",
+   "plot_title": "Build on it before you buy it",
+   "plot_text": "Turn the land around, walk on it and place a cottage. Then go inside, look out of the windows and furnish it.",
+   "plot_id": 0
+  },
+  "about": {
+   "title": "Building Destinations. Creating Experiences. Shaping Opportunities.",
+   "intro": "Abhay Sharma is an entrepreneur, real estate visionary, and hospitality developer with a passion for transforming exceptional locations into remarkable destinations.",
+   "image": "/media/p6a-2000.webp",
+   "body": "## Abhay Sharma\n\nRooted in the natural beauty and cultural heritage of Uttarakhand, his entrepreneurial journey brings together premium real estate, luxury hospitality, sustainable tourism, adventure, and heritage conservation.\n\nWith an eye for opportunity and a vision for the future, he has been associated with several distinctive ventures, including Elephant Brook Resort, Pahadi House, and Camp George Everest, along with other property and tourism development initiatives.\n\nHis approach goes beyond conventional business. It is about identifying extraordinary potential, developing meaningful projects, creating memorable experiences, and unlocking opportunities in some of the most beautiful landscapes of the Himalayas.\n\nFrom premium farmhouse properties and rural land development to distinctive hospitality destinations, Abhay believes in building ventures that deliver lasting value while respecting nature and local communities.\n\nA vision driven by ambition. A journey defined by innovation. A legacy built through destinations that inspire."
+  },
+  "faqs": [
+   {
+    "q": "Can I visit on a weekend?",
+    "a": "Yes. Open days are shown on every property page. Pick one and we will confirm."
+   },
+   {
+    "q": "I live in another state. Can I buy this land?",
+    "a": "It depends on the state, the district and the type of land. We tell you what applies to each plot, and you should confirm it with your own lawyer before paying an advance."
+   },
+   {
+    "q": "Why is the exact location not on the map?",
+    "a": "Some owners prefer privacy. You see the area first, and we share the exact point when your visit is confirmed."
+   },
+   {
+    "q": "Can you help after I buy?",
+    "a": "We can introduce local architects, builders and caretakers. You deal with them directly."
+   }
+  ],
+  "testimonials": [],
+  "pages": [
+   {
+    "slug": "privacy",
+    "title": "Privacy",
+    "body": "## What we collect\n\nYour name, phone number, email and message when you send an enquiry or ask for a visit.\n\n## What we use it for\n\nTo reply to you, arrange visits and tell you about properties you asked for. We do not sell your details.\n\n## Your choice\n\nWrite to us at any time to see, correct or delete your details."
+   },
+   {
+    "slug": "terms",
+    "title": "Terms",
+    "body": "## Listings\n\nDetails come from owners and from our own visits. Sizes, prices and availability can change. Check everything on site and in the papers before you buy.\n\n## Visits\n\nA visit is a chance to look. It does not reserve a property.\n\n## Advice\n\nWe are not lawyers. Take independent legal advice before you pay an advance or sign."
+   }
+  ],
+  "visits": {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "slots": [
+    "10:00 am",
+    "12:00 pm",
+    "2:00 pm",
+    "4:00 pm"
+   ],
+   "lead_days": 1,
+   "max_days": 45,
+   "per_slot": 1,
+   "blocked": []
+  },
+  "seo": {
+   "title": "Farmhouses, holiday homes and riverside land for sale | Dehleez",
+   "description": "Farmhouses, second homes and village land away from the city. See road, water and paper status for every property and book a site visit online.",
+   "hidden":1,"ga_id": "",
+   "pixel_id": ""
+  },
+  "options": {
+   "kinds": [
+    {
+     "id": "farmhouse",
+     "one": "Farmhouse",
+     "many": "Farmhouses"
+    },
+    {
+     "id": "holiday",
+     "one": "Holiday home",
+     "many": "Holiday homes"
+    },
+    {
+     "id": "land",
+     "one": "Land",
+     "many": "Land"
+    }
+   ],
+   "tags": [
+    {
+     "id": "river",
+     "name": "A river",
+     "image": "/media/p1c-2000.webp"
+    },
+    {
+     "id": "forest",
+     "name": "A forest",
+     "image": "/media/p9a-2000.webp"
+    },
+    {
+     "id": "orchard",
+     "name": "An orchard",
+     "image": "/media/p3c-2000.webp"
+    },
+    {
+     "id": "hills",
+     "name": "Open hills",
+     "image": "/media/p5a-2000.webp"
+    }
+   ],
+   "units": [
+    "nali",
+    "acre",
+    "bigha",
+    "guntha",
+    "sq yd",
+    "sq ft"
+   ],
+   "budgets": [
+    7500000,
+    10000000,
+    15000000,
+    20000000,
+    30000000,
+    50000000
+   ]
+  },
+  "smtp": {
+   "host": "",
+   "port": 587,
+   "security": "tls",
+   "user": "",
+   "from_name": "",
+   "from_email": "",
+   "notify_to": "",
+   "pass_locked": ""
+  },
+  "mails": {
+   "enquiry": {
+    "on": true,
+    "subject": "We have your message",
+    "body": "Hello {name},\n\nThank you for writing about {property}. We will call you soon.\n\nIf it is urgent, call {phone}.\n\n{brand}"
+   },
+   "visit_requested": {
+    "on": true,
+    "subject": "Visit request: {property}",
+    "body": "Hello {name},\n\nWe have your request to visit {property} on {date} at {time}. We are checking with the owner and will confirm shortly.\n\nPlease wait for our confirmation before you travel.\n\n{brand}"
+   },
+   "visit_confirmed": {
+    "on": true,
+    "subject": "Visit confirmed: {property}, {date}",
+    "body": "Hello {name},\n\nYour visit to {property} is confirmed for {date} at {time}.\n\nDirections: {map}\n\n{note}\n\nCall {phone} if you are running late.\n\n{brand}"
+   },
+   "visit_new_time": {
+    "on": true,
+    "subject": "A new time for your visit to {property}",
+    "body": "Hello {name},\n\nWe cannot meet you at the time you picked. Could you come on {date} at {time} instead?\n\n{note}\n\nUse the button below to accept or cancel.\n\n{brand}"
+   },
+   "visit_cancelled": {
+    "on": true,
+    "subject": "Your visit to {property} is cancelled",
+    "body": "Hello {name},\n\nWe have to cancel your visit to {property} on {date}.\n\n{note}\n\nCall {phone} to pick another day.\n\n{brand}"
+   }
+  }
+ },
+ "properties": [
+  {
+   "title": "Stone and timber cottage on the river bend",
+   "slug": "stone-and-timber-cottage-on-the-river-bend",
+   "kind": "holiday",
+   "status": "available",
+   "published": 1,
+   "featured": 1,
+   "price": 18500000,
+   "price_note": "",
+   "land_area": 12,
+   "land_unit": "nali",
+   "built_area": 1650,
+   "beds": 2,
+   "baths": 2,
+   "place": "Shivpuri side, near Rishikesh",
+   "state": "Uttarakhand",
+   "lat": 30.14,
+   "lng": 78.39,
+   "exact_location": 0,
+   "tags": [
+    "river",
+    "hills"
+   ],
+   "distances": [
+    {
+     "to": "Rishikesh",
+     "time": "45 min"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "1 hr 20 min"
+    },
+    {
+     "to": "Nearest village shop",
+     "time": "8 min"
+    }
+   ],
+   "summary": "Two bedrooms, a stone chimney and a deck that faces the water. Ready to move in.",
+   "story": "The river bends here, so you hear it from every room but the bank stays wide and dry.\n\nThe cottage is stone up to the sill and timber above. The front wall slides open onto a deck deep enough for a dining table. Both bedrooms get the morning sun; the kitchen gets the evening.\n\n## The land around it\n\nTwelve nali, mostly level, with old oaks along the hill side. There is room for a caretaker's room or a second cottage behind the tree line.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Motorable to the gate"
+    },
+    {
+     "label": "Water",
+     "detail": "Borewell and river line"
+    },
+    {
+     "label": "Power",
+     "detail": "Three-phase, with inverter"
+    },
+    {
+     "label": "Network",
+     "detail": "4G on two networks"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "yes",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p1a-2000.webp",
+     "alt": "Stone and timber cottage beside a wide river",
+     "caption": ""
+    },
+    {
+     "src": "/media/p1b-2000.webp",
+     "alt": "The cottage deck with chairs, evening light",
+     "caption": ""
+    },
+    {
+     "src": "/media/p1c-2000.webp",
+     "alt": "The cottage and river from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p1d-2000.webp",
+     "alt": "River and forested hills upstream",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 4,
+    "fall": "s",
+    "river": "s",
+    "river_gap": 14,
+    "road": "n",
+    "forest": 60,
+    "hills": 60,
+    "plot_trees": 25,
+    "season": 0,
+    "items": [
+     {
+      "type": "cottage",
+      "x": 4,
+      "z": 2,
+      "r": 0
+     },
+     {
+      "type": "garden",
+      "x": -18,
+      "z": -8,
+      "r": 0
+     },
+     {
+      "type": "parking",
+      "x": 16,
+      "z": -10,
+      "r": 1.5708
+     }
+    ],
+    "poster": "/media/plot1-2000.webp",
+    "model": "",
+    "panos": [
+     {
+      "src": "/media/pano1-2000.webp",
+      "title": "From the lawn"
+     }
+    ],
+    "shape": [
+     [
+      -30.1,
+      -16.0
+     ],
+     [
+      26.1,
+      -20.0
+     ],
+     [
+      30.1,
+      18.0
+     ],
+     [
+      -28.1,
+      20.0
+     ]
+    ]
+   }
+  },
+  {
+   "title": "The A-frame at first light",
+   "slug": "the-a-frame-at-first-light",
+   "kind": "holiday",
+   "status": "available",
+   "published": 1,
+   "featured": 1,
+   "price": 14200000,
+   "price_note": "",
+   "land_area": 7,
+   "land_unit": "nali",
+   "built_area": 980,
+   "beds": 1,
+   "baths": 1,
+   "place": "Below Kanatal",
+   "state": "Uttarakhand",
+   "lat": 30.41,
+   "lng": 78.35,
+   "exact_location": 0,
+   "tags": [
+    "river",
+    "forest"
+   ],
+   "distances": [
+    {
+     "to": "Dehradun",
+     "time": "2 hr 30 min"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "2 hr 15 min"
+    },
+    {
+     "to": "Main road",
+     "time": "6 min"
+    }
+   ],
+   "summary": "A tall glass front, one big sleeping loft and forest on two sides.",
+   "story": "Built for weekends. One open room downstairs, a loft bed under the ridge and eight metres of glass pointing up the valley.\n\nMornings start with mist on the water. By ten the sun is on the deck.\n\n## What is included\n\nThe house comes with its deck, wood stove and fitted kitchen. Furniture can be discussed.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Tarred to 200 m, then a stone path"
+    },
+    {
+     "label": "Water",
+     "detail": "Spring line with 2,000 litre tank"
+    },
+    {
+     "label": "Power",
+     "detail": "Single-phase"
+    },
+    {
+     "label": "Network",
+     "detail": "4G on one network"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "progress",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "yes",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p2a-2000.webp",
+     "alt": "A-frame house with a glass front beside a river at dawn",
+     "caption": ""
+    },
+    {
+     "src": "/media/p2b-2000.webp",
+     "alt": "The A-frame lit from inside at night",
+     "caption": ""
+    },
+    {
+     "src": "/media/p2c-2000.webp",
+     "alt": "The A-frame and river from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p2d-2000.webp",
+     "alt": "Early light on the river valley",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 4,
+    "fall": "e",
+    "river": "e",
+    "river_gap": 10,
+    "road": "w",
+    "forest": 85,
+    "hills": 85,
+    "plot_trees": 25,
+    "season": 0,
+    "items": [
+     {
+      "type": "aframe",
+      "x": 4,
+      "z": 2,
+      "r": 1.5708
+     }
+    ],
+    "poster": "/media/plot2-2000.webp",
+    "model": "",
+    "panos": [],
+    "shape": [
+     [
+      -21.4,
+      -13.4
+     ],
+     [
+      18.4,
+      -16.4
+     ],
+     [
+      21.4,
+      14.9
+     ],
+     [
+      -19.9,
+      16.4
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Orchard farmhouse with a long verandah",
+   "slug": "orchard-farmhouse-with-a-long-verandah",
+   "kind": "farmhouse",
+   "status": "available",
+   "published": 1,
+   "featured": 1,
+   "price": 32500000,
+   "price_note": "",
+   "land_area": 2.5,
+   "land_unit": "acre",
+   "built_area": 3200,
+   "beds": 4,
+   "baths": 4,
+   "place": "Near Chakrata",
+   "state": "Uttarakhand",
+   "lat": 30.7,
+   "lng": 77.87,
+   "exact_location": 0,
+   "tags": [
+    "orchard",
+    "hills"
+   ],
+   "distances": [
+    {
+     "to": "Dehradun",
+     "time": "3 hr"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "3 hr 40 min"
+    },
+    {
+     "to": "Nearest hospital",
+     "time": "25 min"
+    }
+   ],
+   "summary": "Four bedrooms on one level, 140 fruit trees and a view straight up the valley.",
+   "story": "Everything is on one floor, so it works for parents and for children. The verandah runs the full length of the house and is where you will end up living.\n\nThe orchard has apple, walnut and apricot, planted in rows you can drive a small tractor between.\n\n## Running it\n\nA local family looks after the trees and is willing to stay on. A separate two-room staff quarter sits by the gate.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Motorable to the porch"
+    },
+    {
+     "label": "Water",
+     "detail": "Borewell, 5,000 litre tank"
+    },
+    {
+     "label": "Power",
+     "detail": "Three-phase and 5 kW solar"
+    },
+    {
+     "label": "Network",
+     "detail": "4G, fibre at the main road"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "progress",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p3a-2000.webp",
+     "alt": "Long single-storey farmhouse with verandah among autumn trees",
+     "caption": ""
+    },
+    {
+     "src": "/media/p3b-2000.webp",
+     "alt": "Farmhouse verandah in evening light",
+     "caption": ""
+    },
+    {
+     "src": "/media/p3c-2000.webp",
+     "alt": "The farmhouse and orchard from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p3d-2000.webp",
+     "alt": "The valley beyond the orchard",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 7,
+    "fall": "s",
+    "river": "none",
+    "river_gap": 15,
+    "road": "w",
+    "forest": 50,
+    "hills": 90,
+    "plot_trees": 45,
+    "season": 2,
+    "items": [
+     {
+      "type": "farmhouse",
+      "x": 8,
+      "z": 0,
+      "r": 0
+     },
+     {
+      "type": "garden",
+      "x": -24,
+      "z": 10,
+      "r": 0
+     },
+     {
+      "type": "gazebo",
+      "x": 36,
+      "z": 16,
+      "r": 0
+     },
+     {
+      "type": "parking",
+      "x": -34,
+      "z": -8,
+      "r": 1.5708
+     }
+    ],
+    "poster": "/media/plot3-2000.webp",
+    "model": "",
+    "panos": [],
+    "shape": [
+     [
+      -61.6,
+      -31.1
+     ],
+     [
+      51.6,
+      -41.1
+     ],
+     [
+      61.6,
+      36.1
+     ],
+     [
+      -56.6,
+      41.1
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Riverside plot with room for two cottages",
+   "slug": "riverside-plot-with-room-for-two-cottages",
+   "kind": "land",
+   "status": "available",
+   "published": 1,
+   "featured": 1,
+   "price": 9600000,
+   "price_note": "",
+   "land_area": 18,
+   "land_unit": "nali",
+   "built_area": 0,
+   "beds": 0,
+   "baths": 0,
+   "place": "Byasi side, near Rishikesh",
+   "state": "Uttarakhand",
+   "lat": 30.08,
+   "lng": 78.48,
+   "exact_location": 0,
+   "tags": [
+    "river",
+    "hills"
+   ],
+   "distances": [
+    {
+     "to": "Rishikesh",
+     "time": "1 hr"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "1 hr 35 min"
+    },
+    {
+     "to": "Main road",
+     "time": "4 min"
+    }
+   ],
+   "summary": "Level grassland above the flood line, with 60 metres of river frontage.",
+   "story": "This is the plot people mean when they say they want land by the river. It is level, it is green and the bank is firm.\n\nTwo cottages fit comfortably with their own approach paths, and the trees at the back give each one privacy.\n\n## Before you plan\n\nConstruction near a river needs the right setback. Ask us for the marked site plan and check it with your architect.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Motorable to the boundary"
+    },
+    {
+     "label": "Water",
+     "detail": "River line, borewell possible"
+    },
+    {
+     "label": "Power",
+     "detail": "Pole at the boundary"
+    },
+    {
+     "label": "Network",
+     "detail": "4G on two networks"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "ask",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p4a-2000.webp",
+     "alt": "Open riverside meadow between forested hills",
+     "caption": ""
+    },
+    {
+     "src": "/media/p4b-2000.webp",
+     "alt": "The river bank beside the plot",
+     "caption": ""
+    },
+    {
+     "src": "/media/p4c-2000.webp",
+     "alt": "The plot and river from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p4d-2000.webp",
+     "alt": "Night sky over the plot",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 3,
+    "fall": "s",
+    "river": "s",
+    "river_gap": 18,
+    "road": "n",
+    "forest": 60,
+    "hills": 60,
+    "plot_trees": 25,
+    "season": 0,
+    "items": [],
+    "poster": "/media/plot4-2000.webp",
+    "model": "",
+    "panos": [
+     {
+      "src": "/media/pano4-2000.webp",
+      "title": "Sunset from the plot"
+     }
+    ],
+    "shape": [
+     [
+      -38.0,
+      -17.8
+     ],
+     [
+      32.0,
+      -23.8
+     ],
+     [
+      38.0,
+      20.8
+     ],
+     [
+      -35.0,
+      23.8
+     ]
+    ]
+   }
+  },
+  {
+   "title": "High meadow facing the snow line",
+   "slug": "high-meadow-facing-the-snow-line",
+   "kind": "land",
+   "status": "available",
+   "published": 1,
+   "featured": 0,
+   "price": 6400000,
+   "price_note": "",
+   "land_area": 10,
+   "land_unit": "nali",
+   "built_area": 0,
+   "beds": 0,
+   "baths": 0,
+   "place": "Above Lansdowne",
+   "state": "Uttarakhand",
+   "lat": 29.84,
+   "lng": 78.68,
+   "exact_location": 0,
+   "tags": [
+    "hills",
+    "forest"
+   ],
+   "distances": [
+    {
+     "to": "Kotdwar",
+     "time": "1 hr 40 min"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "4 hr"
+    },
+    {
+     "to": "Nearest village shop",
+     "time": "15 min"
+    }
+   ],
+   "summary": "An open, gently sloping meadow with forest on three sides.",
+   "story": "No river here, only quiet. The meadow slopes a little to the south, which is what you want for a warm house in winter.\n\nThe last 400 metres are a forest track. Take a car with some ground clearance when you visit.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Forest track for the last 400 m"
+    },
+    {
+     "label": "Water",
+     "detail": "Spring 150 m away"
+    },
+    {
+     "label": "Power",
+     "detail": "Nearest pole 300 m"
+    },
+    {
+     "label": "Network",
+     "detail": "4G on one network"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "progress",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "ask",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "ask",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p5a-2000.webp",
+     "alt": "High meadow at sunset with mountains beyond",
+     "caption": ""
+    },
+    {
+     "src": "/media/p5b-2000.webp",
+     "alt": "The meadow in soft morning light",
+     "caption": ""
+    },
+    {
+     "src": "/media/p5c-2000.webp",
+     "alt": "The meadow from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p5d-2000.webp",
+     "alt": "Peaks beyond the meadow",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 14,
+    "fall": "s",
+    "river": "none",
+    "river_gap": 15,
+    "road": "e",
+    "forest": 75,
+    "hills": 95,
+    "plot_trees": 25,
+    "season": 0,
+    "items": [],
+    "poster": "/media/plot5-2000.webp",
+    "model": "",
+    "panos": [],
+    "shape": [
+     [
+      -24.5,
+      -15.4
+     ],
+     [
+      19.5,
+      -20.4
+     ],
+     [
+      24.5,
+      17.9
+     ],
+     [
+      -22.0,
+      20.4
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Glass and stone farmhouse by the water",
+   "slug": "glass-and-stone-farmhouse-by-the-water",
+   "kind": "farmhouse",
+   "status": "available",
+   "published": 1,
+   "featured": 1,
+   "price": 41000000,
+   "price_note": "",
+   "land_area": 1.8,
+   "land_unit": "acre",
+   "built_area": 3850,
+   "beds": 3,
+   "baths": 4,
+   "place": "Kaudiyala side",
+   "state": "Uttarakhand",
+   "lat": 30.07,
+   "lng": 78.5,
+   "exact_location": 0,
+   "tags": [
+    "river",
+    "hills"
+   ],
+   "distances": [
+    {
+     "to": "Rishikesh",
+     "time": "1 hr 15 min"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "1 hr 50 min"
+    },
+    {
+     "to": "Main road",
+     "time": "3 min"
+    }
+   ],
+   "summary": "Three suites, a double-height stone hall and the river at the end of the lawn.",
+   "story": "The tall stone hall is the heart of the house: a fireplace at one end, the river at the other.\n\nThree bedroom suites open straight onto the deck. The kitchen is set up for a cook, with its own entrance.\n\n## Good to know\n\nThe house was finished recently and has not been rented out.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Motorable to the porch"
+    },
+    {
+     "label": "Water",
+     "detail": "Borewell and filtration"
+    },
+    {
+     "label": "Power",
+     "detail": "Three-phase, 15 kVA generator"
+    },
+    {
+     "label": "Network",
+     "detail": "Fibre to the house"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "yes",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p6a-2000.webp",
+     "alt": "Modern farmhouse of glass and stone beside a river at dusk",
+     "caption": ""
+    },
+    {
+     "src": "/media/p6b-2000.webp",
+     "alt": "The farmhouse deck by day",
+     "caption": ""
+    },
+    {
+     "src": "/media/p6c-2000.webp",
+     "alt": "The farmhouse and river from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p6d-2000.webp",
+     "alt": "River bend at sunset",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 4,
+    "fall": "s",
+    "river": "s",
+    "river_gap": 20,
+    "road": "n",
+    "forest": 60,
+    "hills": 60,
+    "plot_trees": 25,
+    "season": 0,
+    "items": [
+     {
+      "type": "farmhouse",
+      "x": 6,
+      "z": 8,
+      "r": 0
+     },
+     {
+      "type": "pool",
+      "x": -24,
+      "z": 14,
+      "r": 0
+     },
+     {
+      "type": "parking",
+      "x": 26,
+      "z": -18,
+      "r": 0
+     },
+     {
+      "type": "gazebo",
+      "x": 38,
+      "z": 12,
+      "r": 0
+     }
+    ],
+    "poster": "/media/plot6-2000.webp",
+    "model": "",
+    "panos": [],
+    "shape": [
+     [
+      -55.6,
+      -24.7
+     ],
+     [
+      47.6,
+      -32.7
+     ],
+     [
+      55.6,
+      28.7
+     ],
+     [
+      -51.6,
+      32.7
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Maple A-frame with its own hillside",
+   "slug": "maple-a-frame-with-its-own-hillside",
+   "kind": "holiday",
+   "status": "reserved",
+   "published": 1,
+   "featured": 0,
+   "price": 12800000,
+   "price_note": "",
+   "land_area": 9,
+   "land_unit": "nali",
+   "built_area": 1120,
+   "beds": 2,
+   "baths": 1,
+   "place": "Near Chamba",
+   "state": "Uttarakhand",
+   "lat": 30.35,
+   "lng": 78.4,
+   "exact_location": 0,
+   "tags": [
+    "forest",
+    "hills"
+   ],
+   "distances": [
+    {
+     "to": "Rishikesh",
+     "time": "2 hr"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "2 hr 20 min"
+    },
+    {
+     "to": "Chamba market",
+     "time": "20 min"
+    }
+   ],
+   "summary": "A small, warm house that turns gold every October.",
+   "story": "The trees around the house change colour in autumn and drop their leaves in winter, so the view opens just when you want the sun.\n\nOne bedroom downstairs, one in the loft, and a stone path up the hill to a flat spot made for a fire.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Motorable to the gate"
+    },
+    {
+     "label": "Water",
+     "detail": "Village line and tank"
+    },
+    {
+     "label": "Power",
+     "detail": "Single-phase, inverter"
+    },
+    {
+     "label": "Network",
+     "detail": "4G on two networks"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "yes",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p7a-2000.webp",
+     "alt": "A-frame house among golden trees at sunset",
+     "caption": ""
+    },
+    {
+     "src": "/media/p7b-2000.webp",
+     "alt": "The A-frame deck in morning light",
+     "caption": ""
+    },
+    {
+     "src": "/media/p7c-2000.webp",
+     "alt": "The A-frame from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p7d-2000.webp",
+     "alt": "The hillside at midday",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 16,
+    "fall": "w",
+    "river": "none",
+    "river_gap": 15,
+    "road": "n",
+    "forest": 85,
+    "hills": 85,
+    "plot_trees": 25,
+    "season": 2,
+    "items": [
+     {
+      "type": "aframe",
+      "x": 0,
+      "z": 2,
+      "r": -1.5708
+     }
+    ],
+    "poster": "/media/plot7-2000.webp",
+    "model": "",
+    "panos": [],
+    "shape": [
+     [
+      -23.3,
+      -15.4
+     ],
+     [
+      19.3,
+      -19.4
+     ],
+     [
+      23.3,
+      17.4
+     ],
+     [
+      -21.3,
+      19.4
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Three acres on a quiet river",
+   "slug": "three-acres-on-a-quiet-river",
+   "kind": "land",
+   "status": "available",
+   "published": 1,
+   "featured": 0,
+   "price": 27500000,
+   "price_note": "",
+   "land_area": 3,
+   "land_unit": "acre",
+   "built_area": 0,
+   "beds": 0,
+   "baths": 0,
+   "place": "Upper Ganga valley",
+   "state": "Uttarakhand",
+   "lat": 30.22,
+   "lng": 78.6,
+   "exact_location": 0,
+   "tags": [
+    "river",
+    "forest"
+   ],
+   "distances": [
+    {
+     "to": "Rishikesh",
+     "time": "2 hr"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "2 hr 40 min"
+    },
+    {
+     "to": "Main road",
+     "time": "10 min"
+    }
+   ],
+   "summary": "Large enough for a family estate or a small retreat, with nobody across the water.",
+   "story": "A rare size this close to the water. The land steps up in two levels: the lower one for gardens, the upper one for building.\n\nThe opposite bank is forest.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Motorable to the boundary"
+    },
+    {
+     "label": "Water",
+     "detail": "River line"
+    },
+    {
+     "label": "Power",
+     "detail": "Transformer 500 m away"
+    },
+    {
+     "label": "Network",
+     "detail": "4G on one network"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "progress",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "ask",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "ask",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p8a-2000.webp",
+     "alt": "Wide river and open land at dawn",
+     "caption": ""
+    },
+    {
+     "src": "/media/p8b-2000.webp",
+     "alt": "The land by day",
+     "caption": ""
+    },
+    {
+     "src": "/media/p8c-2000.webp",
+     "alt": "The land and river from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p8d-2000.webp",
+     "alt": "Evening light over the river",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 5,
+    "fall": "s",
+    "river": "s",
+    "river_gap": 25,
+    "road": "n",
+    "forest": 75,
+    "hills": 80,
+    "plot_trees": 25,
+    "season": 0,
+    "items": [],
+    "poster": "/media/plot8-2000.webp",
+    "model": "",
+    "panos": [],
+    "shape": [
+     [
+      -77.9,
+      -29.0
+     ],
+     [
+      67.9,
+      -39.0
+     ],
+     [
+      77.9,
+      34.0
+     ],
+     [
+      -72.9,
+      39.0
+     ]
+    ]
+   }
+  },
+  {
+   "title": "Forest cottage for slow mornings",
+   "slug": "forest-cottage-for-slow-mornings",
+   "kind": "holiday",
+   "status": "sold",
+   "published": 1,
+   "featured": 0,
+   "price": 11500000,
+   "price_note": "",
+   "land_area": 6,
+   "land_unit": "nali",
+   "built_area": 1300,
+   "beds": 2,
+   "baths": 2,
+   "place": "Dhanaulti side",
+   "state": "Uttarakhand",
+   "lat": 30.42,
+   "lng": 78.24,
+   "exact_location": 0,
+   "tags": [
+    "forest",
+    "orchard"
+   ],
+   "distances": [
+    {
+     "to": "Mussoorie",
+     "time": "1 hr"
+    },
+    {
+     "to": "Dehradun airport",
+     "time": "2 hr 10 min"
+    },
+    {
+     "to": "Nearest village shop",
+     "time": "10 min"
+    }
+   ],
+   "summary": "Two bedrooms under old trees, with a kitchen garden already going.",
+   "story": "You reach the cottage on foot for the last fifty steps, and that is part of the charm.\n\nThe kitchen garden gives greens most of the year. The deck gets sun from eight to eleven.",
+   "utilities": [
+    {
+     "label": "Road",
+     "detail": "Parking 50 m from the door"
+    },
+    {
+     "label": "Water",
+     "detail": "Spring line and tank"
+    },
+    {
+     "label": "Power",
+     "detail": "Single-phase"
+    },
+    {
+     "label": "Network",
+     "detail": "4G on one network"
+    }
+   ],
+   "papers": [
+    {
+     "label": "Registry (sale deed)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Mutation in seller's name",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Land record copy (khatauni)",
+     "status": "yes",
+     "note": ""
+    },
+    {
+     "label": "Encumbrance certificate",
+     "status": "progress",
+     "note": ""
+    },
+    {
+     "label": "Site demarcation",
+     "status": "yes",
+     "note": ""
+    }
+   ],
+   "who_can_buy": "Rules for buyers from outside the state differ by district and by type of land. Ask us for the written position on this plot before you pay any advance.",
+   "video": "",
+   "brochure": "",
+   "seo_title": "",
+   "seo_desc": "",
+   "photos": [
+    {
+     "src": "/media/p9a-2000.webp",
+     "alt": "Timber cottage in a forest clearing at dawn",
+     "caption": ""
+    },
+    {
+     "src": "/media/p9b-2000.webp",
+     "alt": "The cottage at dusk with lamps on",
+     "caption": ""
+    },
+    {
+     "src": "/media/p9c-2000.webp",
+     "alt": "The cottage from above",
+     "caption": ""
+    },
+    {
+     "src": "/media/p9d-2000.webp",
+     "alt": "Forest beyond the cottage",
+     "caption": ""
+    }
+   ],
+   "scene": {
+    "on": 1,
+    "slope": 8,
+    "fall": "e",
+    "river": "none",
+    "river_gap": 15,
+    "road": "w",
+    "forest": 100,
+    "hills": 60,
+    "plot_trees": 70,
+    "season": 0,
+    "items": [
+     {
+      "type": "cottage",
+      "x": 2,
+      "z": 0,
+      "r": 1.5708
+     },
+     {
+      "type": "garden",
+      "x": -10,
+      "z": 8,
+      "r": 0
+     }
+    ],
+    "poster": "/media/plot9-2000.webp",
+    "model": "",
+    "panos": [],
+    "shape": [
+     [
+      -19.0,
+      -12.8
+     ],
+     [
+      16.0,
+      -15.8
+     ],
+     [
+      19.0,
+      14.3
+     ],
+     [
+      -17.5,
+      15.8
+     ]
+    ]
+   }
+  }
+ ],
+ "posts": [
+  {
+   "title": "Before you buy land in a village: seven things to ask",
+   "slug": "before-you-buy-land-in-a-village",
+   "excerpt": "A short list to carry on your first visit, and what a good answer sounds like.",
+   "cover": "/media/p5a-2000.webp",
+   "published": 1,
+   "ago": 6,
+   "body": "A plot can look perfect at ten in the morning and be the wrong plot. These questions sort it out early.\n\n## 1. Who owns it, on paper?\n\nAsk for the latest land record and match the name with the seller's ID. If there are several owners, every one of them has to agree.\n\n## 2. What type of land is it?\n\nAgricultural land has its own rules on who can buy it and what can be built. These differ from state to state and they change, so get the current position in writing from a local lawyer.\n\n## 3. Is the road legal?\n\nA track across a neighbour's field is not a road. Ask to see it on the map.\n\n## 4. Where does the water come from in May?\n\nEvery spring runs in September. Ask the neighbours about summer.\n\n## 5. Where is the nearest electricity pole?\n\nDistance decides cost.\n\n## 6. Where are the corners?\n\nWalk the boundary with someone who can point to all of them.\n\n## 7. What do the neighbours say?\n\nTwo cups of tea in the village will tell you more than any brochure.",
+   "in": -6
+  },
+  {
+   "title": "Building near a river: what your architect will ask",
+   "slug": "building-near-a-river",
+   "excerpt": "Setback, slope and the highest water anyone remembers.",
+   "cover": "/media/p4a-2000.webp",
+   "published": 1,
+   "ago": 15,
+   "body": "Living next to a river is a joy if the house is in the right place.\n\n## Ask about the highest water\n\nOlder people in the village remember it. Note the level and stay well above it.\n\n## Check the setback\n\nLocal authorities set a minimum distance from the bank. Get the figure in writing before drawing anything.\n\n## Look at the slope behind you\n\nWater also comes from the hill. A simple drain above the house protects it.\n\n## Keep the first cottage small\n\nLive on the land for a year before you build the big one. You will put it somewhere else.",
+   "in": -15
+  },
+  {
+   "title": "A second home that looks after itself",
+   "slug": "a-second-home-that-looks-after-itself",
+   "excerpt": "Caretakers, water tanks and the small choices that save a wasted weekend.",
+   "cover": "/media/p3a-2000.webp",
+   "published": 1,
+   "ago": 27,
+   "body": "Most weekend homes fail on boring things: a dry tank, a dead inverter, a gate key in another city.\n\n## Find the person before the house\n\nA reliable caretaker nearby matters more than a third bedroom.\n\n## Store more water than you think\n\nPlan for a full weekend with guests and no supply.\n\n## Choose materials that age well\n\nStone, lime and oiled wood forgive a monsoon. Glossy finishes do not.",
+   "in": -27
+  }
+ ],
+ "enquiries": [
+  {
+   "type": "property",
+   "name": "Rohan Kulkarni (sample)",
+   "phone": "+91 90000 00001",
+   "email": "rohan@example.com",
+   "city": "Pune",
+   "message": "Is the lower terrace level enough for a lawn? We can visit on a weekend.",
+   "property_id": 1,
+   "budget": "Under ₹2 crore",
+   "stage": "new",
+   "ago": 0,
+   "source": "Property page"
+  },
+  {
+   "type": "property",
+   "name": "Ananya Rao (sample)",
+   "phone": "+91 90000 00002",
+   "email": "ananya@example.com",
+   "city": "Bengaluru",
+   "message": "Looking for a place my parents can use for a month at a time.",
+   "property_id": 3,
+   "budget": "Under ₹5 crore",
+   "stage": "contacted",
+   "ago": 2,
+   "follow_in": 1,
+   "source": "Property page",
+   "notes": [
+    {
+     "by": "Sample",
+     "at": "",
+     "text": "Prefers a call after 7 pm."
+    }
+   ]
+  },
+  {
+   "type": "general",
+   "name": "Farhan Merchant (sample)",
+   "phone": "+91 90000 00003",
+   "email": "farhan@example.com",
+   "city": "Mumbai",
+   "message": "Two families want adjoining plots near water.",
+   "property_id": 0,
+   "budget": "Under ₹3 crore",
+   "stage": "visit",
+   "ago": 5,
+   "follow_in": 3,
+   "source": "Contact page"
+  },
+  {
+   "type": "property",
+   "name": "Meera Nair (sample)",
+   "phone": "+91 90000 00004",
+   "email": "meera@example.com",
+   "city": "Mumbai",
+   "message": "Can the price include furniture?",
+   "property_id": 6,
+   "budget": "Above ₹5 crore",
+   "stage": "negotiating",
+   "ago": 11,
+   "follow_in": 0,
+   "source": "Property page"
+  },
+  {
+   "type": "sell",
+   "name": "Village landowner (sample)",
+   "phone": "+91 90000 00005",
+   "email": "",
+   "city": "Shivpuri",
+   "message": "14 nali beside the road. Want to list it.",
+   "property_id": 0,
+   "budget": "",
+   "stage": "new",
+   "ago": 1,
+   "source": "Sell your land"
+  }
+ ],
+ "visits": [
+  {
+   "name": "Rohan Kulkarni (sample)",
+   "phone": "+91 90000 00001",
+   "email": "rohan@example.com",
+   "property_id": 1,
+   "people": 4,
+   "in": 3,
+   "slot": "10:00 am",
+   "message": "Coming with parents.",
+   "status": "requested",
+   "ago": 0
+  },
+  {
+   "name": "Ananya Rao (sample)",
+   "phone": "+91 90000 00002",
+   "email": "ananya@example.com",
+   "property_id": 3,
+   "people": 2,
+   "in": 5,
+   "slot": "2:00 pm",
+   "message": "",
+   "status": "confirmed",
+   "ago": 2
+  },
+  {
+   "name": "Farhan Merchant (sample)",
+   "phone": "+91 90000 00003",
+   "email": "farhan@example.com",
+   "property_id": 4,
+   "people": 5,
+   "in": 8,
+   "slot": "10:00 am",
+   "message": "Would like to see plot 8 as well.",
+   "status": "new_time",
+   "ago": 4
+  },
+  {
+   "name": "Kabir Shah (sample)",
+   "phone": "+91 90000 00006",
+   "email": "kabir@example.com",
+   "property_id": 6,
+   "people": 2,
+   "in": -6,
+   "slot": "12:00 pm",
+   "message": "",
+   "status": "done",
+   "ago": 12
+  }
+ ]
+}
